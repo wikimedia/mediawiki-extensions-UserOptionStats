@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"useroptionstats": "ورتݨ آلا اختیار اعداد و شمار",
+	"useroptionstats-desc": "MediaWiki ورتݨ آلا اختیار ورتݨ تے رپورٹ کرݨ کیتے [[Special:UserOptionStats|خاص ورقہ]]",
+	"uos-warn": "PHPlot نصب کائنی!",
+	"uos-choose": "ہیٹھاں ݙتے ورتݨ آلا اختیارات وچوں ہک چݨو: $1",
+	"uos-choose-hidden": "ہیٹھاں ݙتے لُکے ورتݨ آلا اختیارات وچوں ہک چݨو: $1",
+	"uos-unknown": "*طے شدہ",
+	"uos-other": "*ٻیا",
+	"uos-title": "ورتݨ آلا اختیار $1 دیاں قدراں دی ونڈ"
+}
